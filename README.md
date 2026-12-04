@@ -11,11 +11,11 @@ Optimizing functionals over the space of probability measures is now ubiquitous 
 ## Citation
 
 ```
-@article{bonet2026difference,
-    title={{Difference of Convex Programming in the Wasserstein Space with Applications to MMD Optimization}},
-    author={Clément Bonet and Pierre-Cyril Aubin-Frankowski and Youssef Mroueh},
-    year={2026},
-    journal={arXiv preprint arXiv:2606.27767}
+@inproceedings{bonet2026difference,
+  title={{Difference of Convex Programming in the Wasserstein Space with Applications to MMD Optimization}},
+  author={Cl{\'e}ment Bonet and Pierre-Cyril Aubin-Frankowski and Youssef Mroueh},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026}
 }
 ```
 
